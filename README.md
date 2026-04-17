@@ -151,4 +151,4 @@ Desenvolvido com `Gradio`, apresentando abas únicas e dedicadas para os resulta
 ## 👨‍💻 Autor
 
 Desenvolvido por **Victor** ([VictorDevloaper](https://github.com/VictorDevloaper))  
-*Projeto Prático Construído Para o Bootcamp Data Analytics & Machine Learning — DIO (2024)*
+*Projeto Prático Construído Para o Bootcamp Data Analytics & Machine Learning — DIO (2026)*
